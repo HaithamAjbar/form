@@ -1,0 +1,88 @@
+h1, p{
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+    background: linear-gradient(rgba(7, 136, 196, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.pexels.com/photos/1933239/pexels-photo-1933239.jpeg') no-repeat center center / cover;
+    background-position: cover;
+    color: aliceblue;
+    
+}
+
+form{
+    background-color: #222831;
+    margin: auto;
+    width: 120%;
+    height: auto;
+    max-width: 800px;
+    min-width: 300px;
+    box-shadow: 0 0 20px 0 #000000 ;
+    font-family: "Gill Sans Extrabold", sans-serif;
+    padding: 10px;
+}
+
+textarea, #name , #email, #number, select{
+    background-color: #393E46;
+    width: 100%;
+    margin: auto;
+}
+
+::placeholder,option{
+    color: white;
+}
+
+label, #name , #email, #number{
+    display: block;
+    margin: 0 8px 15px 0;
+}
+
+fieldset{
+    margin: 20px 0 0 0;
+    border: none;
+}
+
+.border{
+    border-bottom: 3px solid #393E46;
+    
+    
+}
+
+.inline{
+    width: unset;
+    margin: 0 0.5em 0 0;
+    vertical-align: middle;
+}
+
+label, input, select, legend{
+    font-size: 120%;
+}
+
+input{
+    padding: 0 0 5px 10px;
+}
+
+::placeholder{
+    font-size: medium;
+}
+
+input[type="submit"] {
+  display: block;
+  width: 60%;
+  margin: 1em auto;
+  height: 2em;
+  font-size: 1.1rem;
+  background-color: #3b3b4f;
+  border-color: white;
+  min-width: 300px;
+  color: #ffffff;
+  padding-top: 2px;
+}
+
+.margin{
+    margin: 0px 0 0 0;
+}
+
+#dropdown, #gender{
+    color: #ffffff;
+}
