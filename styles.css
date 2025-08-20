@@ -26,6 +26,7 @@ textarea, #name , #email, #number, select{
     background-color: #393E46;
     width: 100%;
     margin: auto;
+    color: #ffffff;
 }
 
 ::placeholder,option{
@@ -85,4 +86,5 @@ input[type="submit"] {
 
 #dropdown, #gender{
     color: #ffffff;
+
 }
